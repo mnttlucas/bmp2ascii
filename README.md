@@ -1,0 +1,1 @@
+Quick project to try some luminance formulas and convert into ASCII
